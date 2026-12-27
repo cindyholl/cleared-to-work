@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /dashboard
+Disallow: /companies
+Disallow: /settings
+Disallow: /overview
+Disallow: /starter-path
+Disallow: /invitations
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /confirm-password
+Disallow: /email
+Disallow: /automated-emails
+Disallow: /feedback
+Disallow: /up
+
+Sitemap: https://clearedtowork.ca/sitemap.xml
